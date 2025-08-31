@@ -1,0 +1,10 @@
+parameters:
+  disallowedNamespaces:
+    -
+      namespace: 'Illuminate\Support\Facades\*'
+      message: 'use Thinkycz\LaravelCore\Support\Resolver::*()'
+      allowIn:
+        - tests/*
+        - src/Support/Resolver.php
+        - src/Testing/*
+        - src/Container/*
